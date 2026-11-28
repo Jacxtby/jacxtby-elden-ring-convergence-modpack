@@ -278,4 +278,21 @@ MODDING/
     ```toml
     [[natives]]
     path = './../mod/dll/Zibinha_NoRuneLoss.dll'
+    
     ```
+
+    ### 4.12 Boss Invazion Project
+- **Author:** CardosoOriginal
+- **Link:** [Nexus Mods](https://www.nexusmods.com/eldenring/mods/11389)
+- **Backup & Archive:**
+ - **Copy** archive -> `ELDEN RING BACKUP\MODS`
+ - **Copy** archive -> `ELDEN RING MODDING\MODS`
+- **Installation:**
+ - **Copy** `Cardoso_Boss_Invazion.dll`, `Cardoso_Boss_Invazion_HYBRID_TEST.ini`, `Cardoso_Boss_Invazion_names.txt`, `Cardoso_Boss_Invazion_REWARDS_TEST.ini` -> `<Game Directory>\mods`
+- **Configuration:**
+ - **Edit** `convergence.me3` and `convergence - seamless.me3` — add the following line:
+    ```toml
+    [[natives]]
+    path = './../mod/dll/Cardoso_Boss_Invazion.dll'
+    ```
+- **In-Game Activation:** Press `F7`
